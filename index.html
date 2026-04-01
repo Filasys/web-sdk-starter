@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Filasys Web SDK Starter</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <header class="header">
+      <span class="title">Fruits straight from the garden</span>
+    </header>
+    <main class="main">
+      <section class="items">
+        <header class="header">Our fresh fruits!</header>
+        <div class="item">
+          <div class="img" id="strawberries"></div>
+          <section class="description">
+            <header class="header">Strawberries</header>
+            <main class="main">
+              <span class="price">6$</span>
+              <button type="button" class="add-to-cart" id="add-strawberries">Add To Cart</button>
+            </main>
+          </section>
+        </div>
+        <div class="item">
+          <div class="img" id="oranges"></div>
+          <section class="description">
+            <header class="header">Oranges</header>
+            <main class="main">
+              <span class="price">7$</span>
+              <button type="button" class="add-to-cart" id="add-oranges">Add To Cart</button>
+            </main>
+          </section>
+        </div>
+        <div class="item">
+          <div class="img" id="lemons"></div>
+          <section class="description">
+            <header class="header">Lemons</header>
+            <main class="main">
+              <span class="price">3$</span>
+              <button type="button" class="add-to-cart" id="add-lemons">Add To Cart</button>
+            </main>
+          </section>
+        </div>
+      </section>
+      <section class="cart">
+        <header class="header">Your Tasty Cart</header>
+        <main class="main">
+          <div class="line">
+            <header class="header">Strawberries</header>
+            <main class="main">6$ x <span id="s-count">0</span></main>
+          </div>
+          <div class="line">
+            <header class="header">Oranges</header>
+            <main class="main">7$ x <span id="o-count">0</span></main>
+          </div>
+          <div class="line">
+            <header class="header">Lemons</header>
+            <main class="main">3$ x <span id="l-count">0</span></main>
+          </div>
+        </main>
+        <footer class="footer">
+          <button type="button" class="checkout">Checkout</button>
+        </footer>
+      </section>
+    </main>
+    <footer class="footer">
+      <section class="section">Example provided by <a href="https://filasys.com" class="link"><img src="./logo-icon.png" width="16" height="16" /><span>Filasys</span></a></section>
+      <section class="section">Read more about the Web SDK <a href="https://docs.filasys.com/web-sdk" class="link">here</a></section>
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>

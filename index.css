@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  font-family: Inter,Inter Fallback;
+  font-style: normal;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+  background-color: white;
+  overflow: hidden;
+
+  & > .header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    gap: 16px;
+    padding-inline: 16px;
+    block-size: 64px;
+    inline-size: 100%;
+    border-block-end: 2px solid rgb(229 229 229);
+
+    & > .title {
+      color: black;
+      font-size: 32px;
+      font-weight: 600;
+    }
+  }
+
+  & > .main {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 0px;
+    block-size: calc(100% - 64px - 48px);
+    inline-size: 100%;
+
+    & > .items {
+      flex: 1 1 auto;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      flex-direction: column;
+      gap: 16px;
+      padding-block: 32px;
+      padding-inline: 16px;
+      block-size: 100%;
+      overflow: auto;
+      scrollbar-width: thin;
+
+      & > .header {
+        inline-size: 100%;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 48px;
+        text-align: center;
+      }
+
+      & > .item {
+        flex: 0 0 auto;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: row;
+        gap: 0px;
+        block-size: 128px;
+        inline-size: 512px;
+        border: 1px solid grey;
+        border-radius: 8px;
+        background-color: white;
+        overflow: hidden;
+
+        & > .img {
+          block-size: 100%;
+          aspect-ratio: 1 / 1;
+          background-size: cover;
+          background-repeat: no-repeat;
+
+          &#strawberries {
+            background-image: url("./strawberries.jpg");
+          }
+
+          &#oranges {
+            background-image: url("./oranges.jpg");
+          }
+
+          &#lemons {
+            background-image: url("./lemons.jpg");
+          }
+        }
+
+        & > .description {
+          flex: 1 1 auto;
+          display: flex;
+          justify-content: center;
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 16px;
+          padding-block: 8px;
+          padding-inline: 16px;
+          block-size: 100%;
+
+          & > .header {
+            flex: 0 0 auto;
+            color: black;
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 36px;
+            text-align: start;
+          }
+
+          & > .main {
+            flex: 0 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-direction: row;
+            gap: 16px;
+            inline-size: 100%;
+
+            & > .price {
+              color: black;
+              font-size: 16px;
+              font-weight: 400;
+              line-height: 24px;
+            }
+
+            & > .add-to-cart {
+              padding-inline: 16px;
+              border: none;
+              border-radius: 4px;
+              background-color: #208ef6;
+              color: white;
+              font-size: 16px;
+              font-weight: 400;
+              line-height: 36px;
+              text-align: center;
+              filter: brightness(1);
+              transition: filter .5s cubic-bezier(0.075, 0.82, 0.165, 1);
+              cursor: pointer;
+
+              &:hover,
+              &:focus-visible {
+                filter: brightness(1.15);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    & > .cart {
+      flex: 0 0 384px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 0px;
+      block-size: 100%;
+      border-inline-start: 1px solid grey;
+
+      & > .header {
+        flex: 0 0 auto;
+        padding-inline: 16px;
+        inline-size: 100%;
+        background-color: #F5BE20;
+        color: black;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 46px;
+        text-align: center;
+      }
+
+      & > .main {
+        flex: 1 1 auto;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+        padding-block: 16px;
+        inline-size: 100%;
+        overflow-y: auto;
+        scrollbar-width: thin;
+
+        & > .line {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-direction: row;
+          gap: 8px;
+          padding-inline: 16px;
+          inline-size: 100%;
+
+          & > .header {
+            font-weight: 500;
+          }
+        }
+      }
+
+      & > .footer {
+        flex: 0 0 auto;
+        padding-block: 8px;
+        padding-inline: 16px;
+        inline-size: 100%;
+        border-block-start: 1px solid rgb(229 229 229);
+        background-color: white;
+
+        & > .checkout {
+          inline-size: 100%;
+          border: none;
+          border-radius: 4px;
+          background-color: #208ef6;
+          color: white;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 36px;
+          text-align: center;
+          filter: brightness(1);
+          transition: filter .5s cubic-bezier(0.075, 0.82, 0.165, 1);
+          cursor: pointer;
+
+          &:hover,
+          &:focus-visible {
+            filter: brightness(1.15);
+          }
+        }
+      }
+    }
+  }
+
+  & > .footer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    gap: 48px;
+    padding-inline: 16px;
+    block-size: 48px;
+    inline-size: 100%;
+    border-block-start: 1px solid rgb(229 229 229);
+    background-color: rgb(244 244 244);
+
+    & > .section {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      flex-direction: row;
+      gap: 8px;
+
+      & > .link {
+        display: inline-flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: row;
+        gap: 8px;
+        color: #208ef6;
+        font-size: 16px;
+        font-weight: 500;
+        text-decoration: none;
+      }
+    }
+  }
+}
